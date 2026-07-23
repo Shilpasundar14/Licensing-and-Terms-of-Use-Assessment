@@ -13,7 +13,21 @@ This repository contains the **systematic licensing audit** of 39 biomedical dat
 | File | Description |
 |------|-------------|
 | `Source Terms of Use Assessments.xlsx` | Per-source audit of license type, terms of use, commercial and redistribution permissions, attribution requirements, ShareAlike obligations, and component-level heterogeneity. Each of the 39 sources is classified into one of five operational reuse categories. |
+| `1. Legal Interoperability - Talk Abstract - BOSC.pdf` | Accepted talk abstract for BOSC (Bioinformatics Open Source Conference) @ ISMB 2026. Also available as `.docx`. |
+| `2. Legal Interoperability - Talk Slides - BOSC.pdf` | Presentation slides delivered at BOSC @ ISMB 2026. |
 
+---
+
+## Presentation
+
+This work was presented as a talk at the **Bioinformatics Open Source Conference (BOSC) @ ISMB 2026**:
+
+> Sundar S, Korn D, Carbon S, Su A, Brush M, Haendel M. *Legal interoperability as infrastructure: Enabling computable licensing in biomedical knowledge graphs.* BOSC @ ISMB 2026.
+
+Both the presented materials are included in this repository:
+
+- 📄 **Abstract** — [`1. Legal Interoperability - Talk Abstract - BOSC.pdf`](./1.%20Legal%20Interoperability%20-%20Talk%20Abstract%20-%20BOSC.pdf)
+- 📊 **Slides** — [`2. Legal Interoperability - Talk Slides - BOSC.pdf`](./2.%20Legal%20Interoperability%20-%20Talk%20Slides%20-%20BOSC.pdf)
 
 ---
 
@@ -69,3 +83,22 @@ Next steps include a **machine-readable Legal-FAIR schema** and publication to [
 
 ## Authors and Affiliations
 [Shilpa Sundar, PharmD, MPS](https://www.linkedin.com/in/drshilpasundar/) - TISLab, Department of Genetics, UNC Chapel Hill
+
+---
+
+## License
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+The contents of this repository — the licensing audit spreadsheet, the documentation, and the presentation materials — are licensed under a
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [`LICENSE`](./LICENSE) for the full legal code.
+
+You are free to **share** (copy and redistribute in any medium or format) and **adapt** (remix, transform, and build upon) this material for any purpose, including commercially, provided you give appropriate credit, link to the license, and indicate if changes were made.
+
+**Suggested attribution:**
+
+> Sundar S, Korn D, Carbon S, Su A, Brush M, Haendel M. *Licensing and Terms of Use Assessment of NCATS Biomedical Data Translator Sources.* 2026. https://github.com/Shilpasundar14/Licensing-and-Terms-of-Use-Assessment — licensed under CC BY 4.0.
+
+CC BY 4.0 was chosen deliberately: this repository is data and documentation rather than software, and the audit argues that reusable resources should carry explicit, machine-readable, attribution-based terms. Applying that standard to this repository itself is the point. Any code added here later should be released separately under a software license (e.g., MIT or Apache-2.0), since Creative Commons licenses are not intended for source code.
+
+**Note on assessed sources:** the licenses recorded in this audit belong to their respective data providers and are unchanged by this license. CC BY 4.0 covers this repository's own analysis, classification, and documentation only.
