@@ -13,7 +13,7 @@ This repository contains the **systematic licensing audit** of 39 biomedical dat
 | File | Description |
 |------|-------------|
 | `Source Terms of Use Assessments.xlsx` | Per-source audit of license type, terms of use, commercial and redistribution permissions, attribution requirements, ShareAlike obligations, and component-level heterogeneity. Each of the 39 sources is classified into one of five operational reuse categories. |
-| `1. Legal Interoperability - Talk Abstract - BOSC.pdf` | Accepted talk abstract for BOSC (Bioinformatics Open Source Conference) @ ISMB 2026. Also available as `.docx`. |
+| `1. Legal Interoperability - Talk Abstract - BOSC.pdf` | Accepted talk abstract for BOSC (Bioinformatics Open Source Conference) @ ISMB 2026. |
 | `2. Legal Interoperability - Talk Slides - BOSC.pdf` | Presentation slides delivered at BOSC @ ISMB 2026. |
 
 ---
