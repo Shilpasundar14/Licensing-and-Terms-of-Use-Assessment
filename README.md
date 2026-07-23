@@ -90,14 +90,14 @@ Next steps include a **machine-readable Legal-FAIR schema** and publication to [
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-The contents of this repository — the licensing audit spreadsheet, the documentation, and the presentation materials — are licensed under a
+The contents of this repository: the licensing audit spreadsheet, the documentation, and the presentation materials- are licensed under a
 [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [`LICENSE`](./LICENSE) for the full legal code.
 
 You are free to **share** (copy and redistribute in any medium or format) and **adapt** (remix, transform, and build upon) this material for any purpose, including commercially, provided you give appropriate credit, link to the license, and indicate if changes were made.
 
 **Suggested attribution:**
 
-> Sundar S, Korn D, Carbon S, Su A, Brush M, Haendel M. *Licensing and Terms of Use Assessment of NCATS Biomedical Data Translator Sources.* 2026. https://github.com/Shilpasundar14/Licensing-and-Terms-of-Use-Assessment — licensed under CC BY 4.0.
+> Sundar S, Korn D, Carbon S, Su A, Brush M, Haendel M. *Licensing and Terms of Use Assessment of NCATS Biomedical Data Translator Sources.* 2026. https://github.com/Shilpasundar14/Licensing-and-Terms-of-Use-Assessment - licensed under CC BY 4.0.
 
 CC BY 4.0 was chosen deliberately: this repository is data and documentation rather than software, and the audit argues that reusable resources should carry explicit, machine-readable, attribution-based terms. Applying that standard to this repository itself is the point. Any code added here later should be released separately under a software license (e.g., MIT or Apache-2.0), since Creative Commons licenses are not intended for source code.
 
